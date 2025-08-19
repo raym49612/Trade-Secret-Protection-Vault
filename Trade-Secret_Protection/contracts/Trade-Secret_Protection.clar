@@ -153,7 +153,6 @@
     (ok true)
   )
 )
-
 ;; Access a trade secret (returns metadata only, not encrypted content)
 (define-public (access-trade-secret (secret-id uint))
   (let 
