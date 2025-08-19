@@ -192,7 +192,6 @@
     })
   )
 )
-
 ;; Deactivate a trade secret
 (define-public (deactivate-secret (secret-id uint))
   (let ((secret (unwrap! (map-get? trade-secrets { secret-id: secret-id }) err-not-found)))
