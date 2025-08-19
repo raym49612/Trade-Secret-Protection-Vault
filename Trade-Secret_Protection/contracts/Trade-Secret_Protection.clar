@@ -137,7 +137,6 @@
     (ok true)
   )
 )
-
 ;; Revoke access to a trade secret
 (define-public (revoke-access (secret-id uint) (user principal))
   (let ((secret (unwrap! (map-get? trade-secrets { secret-id: secret-id }) err-not-found)))
