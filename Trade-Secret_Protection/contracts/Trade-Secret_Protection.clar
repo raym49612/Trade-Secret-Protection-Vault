@@ -58,7 +58,6 @@
 )
 
 ;; Public Functions
-
 ;; Store a new trade secret
 (define-public (store-trade-secret 
   (title (string-ascii 100))
