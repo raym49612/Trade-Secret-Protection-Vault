@@ -247,7 +247,6 @@
     )
   )
 )
-
 ;; Verify proof of existence
 (define-read-only (verify-proof-of-existence (content-hash (buff 32)))
   (map-get? proof-timestamps { content-hash: content-hash })
