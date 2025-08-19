@@ -211,7 +211,6 @@
     (ok true)
   )
 )
-
 ;; Update vault fee (owner only)
 (define-public (set-vault-fee (new-fee uint))
   (begin
