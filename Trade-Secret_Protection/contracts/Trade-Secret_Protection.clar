@@ -278,7 +278,6 @@
 )
 
 ;; Private Functions
-
 ;; Log access events
 (define-private (log-access (secret-id uint) (accessor principal) (action (string-ascii 20)))
   (let ((access-count (get-access-count secret-id)))
