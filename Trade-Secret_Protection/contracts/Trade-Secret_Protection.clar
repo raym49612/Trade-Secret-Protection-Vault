@@ -110,7 +110,6 @@
     (ok secret-id)
   )
 )
-
 ;; Grant access to a trade secret
 (define-public (grant-access 
   (secret-id uint)
