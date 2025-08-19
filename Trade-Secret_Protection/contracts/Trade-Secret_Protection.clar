@@ -35,7 +35,6 @@
   { secret-id: uint, user: principal }
   { granted-at: uint }
 )
-
 ;; Store proof of existence timestamps
 (define-map proof-timestamps
   { content-hash: (buff 32) }
